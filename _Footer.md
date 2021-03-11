@@ -1,0 +1,11 @@
+# To Do
+- [ ] Set session cookies to only be passed over secure connections
+- [ ] Change credentials for the database and delete the test users before handing off the project
+- [ ] Create a page where users can view or update their information (name, email, etc.)
+- [ ] Check if a user is a verifier before processing a verify submission post request
+- [ ] Update title on officeholder page to not rely on the office, since
+- [ ] Check if the email is already in use when creating a new account
+- [ ] Email user when their submission is rejected
+- [ ] Change rejection reasons interface to use a dropdown menu
+- [ ] Add ARIA properties to the pages
+- [ ] Let a query be passed to the search bar component so it is shown
