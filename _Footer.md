@@ -1,7 +1,7 @@
 # To Do
 - [ ] Set session cookies to only be passed over secure connections
 - [ ] Change credentials for the database and delete the test users before handing off the project
-- [ ] Create a page where users can view or update their information (name, email, etc.)
+- [x] Create a page where users can view or update their information (name, email, etc.)
 - [x] Check if a user is a verifier before processing a verify submission post request
 - [ ] Update title on officeholder page to not rely on the office, since an officeholder can have multiple offices
 - [ ] Check if the email is already in use when creating a new account
