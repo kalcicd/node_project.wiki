@@ -8,4 +8,4 @@
 - [ ] Email user when their submission is rejected
 - [ ] Change rejection reasons interface to use a dropdown menu
 - [ ] Add ARIA properties to the pages
-- [ ] Let a query be passed to the search bar component so it is shown on the results page
+- [X] Let a query be passed to the search bar component so it is shown on the results page
